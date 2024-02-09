@@ -1,0 +1,365 @@
+
+.slova{
+  all: unset;
+}
+
+.ukloniPlavuLiniju{
+  text-decoration: none;
+}
+
+#dugmeZaKontakt{
+  margin-right: 10px;
+}
+
+#dugmeZaGaleriju, #dugmeZaPrijatelje{
+  margin-right: 7px;
+}
+
+
+html{
+  scroll-snap-type: y mandatory;
+  /* scroll-padding-block: 30px; */
+}
+
+section{
+  /* height: 100vh; */
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  scroll-margin-top: 100px;
+}
+
+
+.sekcije{
+  display: flex;
+  flex-direction: row;
+  margin-top: 50px; 
+  margin-bottom: 50px;
+  
+}
+
+.a{
+  width: 25%;
+  height: 250px;
+  margin-bottom: 15px;
+  /* background-color: blue; */
+}
+
+.b{
+  width: 25%;
+  height: 250px;
+  margin-bottom: 15px;
+  /* background-color: rgb(255, 0, 0); */
+}
+
+.c{
+  width: 25%;
+  height: 250px;
+  margin-bottom: 15px;
+  /* background-color: rgb(0, 255, 13); */
+}
+
+.slikaUGaleriji:hover{
+  opacity: 0.5;
+}
+
+@media (max-width: 991px){
+  .sekcije{
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px; 
+    margin-bottom: 50px; 
+  }
+  html{
+    scroll-snap-type: none;
+  }
+  .slikeRow{
+    flex-direction: column;
+  }
+  .a{
+    width: 100%;
+    height: auto;
+    /* background-color: deeppink; */
+  }
+  .b{
+    width: 100%;
+    height: auto;
+    /* background-color: deeppink; */
+  }
+  .c{
+    width: 100%;
+    height: auto;
+    /* background-color: deeppink; */
+  }
+}
+
+.box {
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+
+
+#navigacioni {
+    background-color: rgb(43, 41, 41);
+}
+
+#navigacija {
+    background-color:  #000000;;
+    padding: 0.5%;
+    /* justify-content: center; */
+    /* margin-right: 50%; */
+}
+
+#pozadina {
+  background-color: black;
+  
+}
+
+
+
+.izmenidugme {
+  margin-left: 5%;
+}
+
+
+.btn-primary {
+    color: #fff;
+    background-color: #c9ab04;
+    border-color: rgb(43, 41, 41); 
+    border-radius: 8%;
+}
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active, .open>.dropdown-toggle.btn-primary {
+    color: #fff;
+    background-color: #ffffff;
+    border-color: rgb(43, 41, 41); 
+    .slova{
+      color: black;
+    }
+}
+
+
+#korpica:hover {
+  fill: #000000;
+}
+
+#Heder-i-Futer-Kartice {
+  background-color: rgb(11, 11, 83);
+}
+
+#body-kartice {
+  background-color:  rgb(60, 60, 126);
+}
+
+#about-kartica {
+  justify-self: center;
+}
+
+#donji-deo-futera{
+  /* background-image: url("kugla.png"); */
+  border-top: #ffffff;
+  background-color:  rgb(0, 0, 0);
+  height: 75px;
+}
+
+#gornji-deo-futera {
+    background-color:  rgb(255, 255, 255);
+    height: 10px;
+    margin-top: 12px;  
+}
+
+#glavni-deo-futera {
+    background-color: rgb(0, 0, 0);
+    
+}
+
+#profil-futer {
+  margin-top: 131px;
+}
+
+#batn{
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+  border-width: 3px;
+}
+
+#batn:hover, #batn:focus #batn.active {
+    border-color: #ffffff;
+    background-color: #ffffff;
+    .slova{
+      color: black;
+    }
+}
+
+#batn-red:hover, #batn-red:focus #batn-red.active {
+  border-color: #ca6200;
+  background-color: #ca6200;
+
+}
+
+#batn-red {
+  background-color: #cc0000;
+}
+
+#SlikaKonteiner {
+    height: 100px;
+    width: 125px;
+    margin-bottom: 15px;
+    
+}
+
+#SlikaProizvod {
+    height: 100%;
+    width: 100%;
+    
+}
+
+#KarticaParagraf {
+    margin-left: 10px;
+}
+
+#slajdsou {
+    /* margin: 10%; */
+    /* height: 400px; */
+    /* width: auto; */
+    max-height: 400px;
+    max-width: 500px;
+   
+
+} 
+
+/* #slajdbatn {
+  margin-right: 50%;
+} */
+
+#slajdpic {
+  height: 100%;
+  width: 100%;
+  max-height: 400px;
+  max-width: 500px;
+  
+}
+
+#slajdkonteiner {
+  max-height: 400px;
+  max-width: 500px;
+ 
+}
+
+#link-za-navbar {
+  text-decoration: none;
+}
+
+#ukupna-cena {
+  background-color: rgb(11, 11, 83);
+  text-align: center;
+}
+
+#margina-kartice-u-korpi {
+  margin-top: 0%;
+  padding-top: 0%;
+}
+
+
+/* LOGIN/REGISTER POPUP */
+
+
+
+
+  .loginPopup , .registerPopup {
+    position: top;
+    text-align: center;
+    width: 100%;
+    /* margin-bottom: 50px; */
+  }
+  .formPopup {
+    display: none;
+    position: absolute;
+    left: 50%;
+    top: 5%;
+    transform: translate(-50%, 5%);
+    border: 3px solid #999999;
+    z-index: 9;
+  }
+  .formContainer {
+    max-width: 300px;
+    padding: 20px;
+    background-color: #fff;
+  }
+  .formContainer input[type=text],
+  .formContainer input[type=password] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 20px 0;
+    border: none;
+    background: #eee;
+  }
+  .formContainer input[type=text]:focus,
+  .formContainer input[type=password]:focus {
+    background-color: #ddd;
+    outline: none;
+  }
+  .formContainer .btn {
+    padding: 12px 20px;
+    border: none;
+    background-color: #0D6EFD;
+    color: #fff;
+    cursor: pointer;
+    width: 100%;
+    margin-bottom: 15px;
+    opacity: 0.8;
+  }
+  .formContainer .cancel {
+    background-color: #cc0000;
+  }
+  .formContainer .cancel:hover {
+    background-color: #ca6200;
+  }
+  .formContainer .btn:hover,
+  .openButton:hover {
+    opacity: 1;
+  }
+
+  /* KRAJ REGISTERA */
+
+  /* OCENE */
+
+  .rating {
+    font-size: 0; 
+    direction: rtl; 
+  }
+  
+  
+  .rating input {
+    display: none;
+  }
+  
+  
+  .rating label {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    padding: 0;
+    font-size: 24px;
+    text-align: center;
+    line-height: 20px;
+    cursor: pointer;
+    color: #ccc;
+    transform: rotateY(180deg); 
+  }
+  
+ 
+  .rating label:hover,
+  .rating label:hover ~ label,
+  .rating input:checked ~ label {
+    color: #f90; 
+  }
+
+  #zvezdice {
+    /* margin-left: 44.5%; */
+    text-align: center;
+
+  }
+
+
