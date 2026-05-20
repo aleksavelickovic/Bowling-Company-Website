@@ -1,0 +1,218 @@
+.slova{
+  all: unset;
+  color: white;
+}
+
+.ukloniPlavuLiniju{
+  text-decoration: none;
+}
+
+#dugmeZaKontakt{
+  margin-right: 10px;
+}
+
+#dugmeZaGaleriju, #dugmeZaPrijatelje{
+  margin-right: 7px;
+}
+
+
+html{
+  scroll-snap-type: y mandatory;
+  /* scroll-padding-block: 30px; */
+}
+
+section{
+  /* height: 100vh; */
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  scroll-margin-top: 100px;
+}
+
+
+.sekcije{
+  display: flex;
+  flex-direction: row;
+  margin-top: 50px; 
+  margin-bottom: 50px;
+  
+}
+
+.a{
+  width: 25%;
+  height: 250px;
+  margin-bottom: 15px;
+  /* background-color: blue; */
+}
+
+.b{
+  width: 25%;
+  height: 250px;
+  margin-bottom: 15px;
+  /* background-color: rgb(255, 0, 0); */
+}
+
+.c{
+  width: 25%;
+  height: 250px;
+  margin-bottom: 15px;
+  /* background-color: rgb(0, 255, 13); */
+}
+
+.slikaUGaleriji:hover{
+  opacity: 0.5;
+  transition: opacity 0.25s;
+}
+
+@media (max-width: 991px){
+  .sekcije{
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px; 
+    margin-bottom: 50px; 
+  }
+  html{
+    scroll-snap-type: none;
+  }
+  .slikeRow{
+    flex-direction: column;
+  }
+  .a{
+    width: 100%;
+    height: auto;
+    /* background-color: deeppink; */
+  }
+  .b{
+    width: 100%;
+    height: auto;
+    /* background-color: deeppink; */
+  }
+  .c{
+    width: 100%;
+    height: auto;
+    /* background-color: deeppink; */
+  }
+}
+
+.box {
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+#navigacioni {
+    background-color: rgb(43, 41, 41);
+}
+
+#navigacija {
+    background-color:  #000000;
+    padding: 0.5%;
+    /* justify-content: center; */
+    /* margin-right: 50%; */
+}
+
+#pozadina {
+  background-image: linear-gradient(45deg,red, black, red, black, red, black, red, black, red, black, red, black, red, black);
+  background-repeat: repeat;
+  background-attachment: fixed; 
+  color: white;  
+}
+
+.izmenidugme {
+  margin-left: 5%;
+}
+
+
+.btn-primary {
+    color: #fff;
+    background-color: #c9ab04;
+    border-color: rgb(43, 41, 41); 
+    border-radius: 8%;
+}
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active, .open>.dropdown-toggle.btn-primary {
+    color: red;
+    background-color: red;
+    border-color: rgb(43, 41, 41); 
+    .slova{
+      color: white;
+    }
+}
+
+
+#korpica:hover {
+  fill: #000000;
+}
+
+#Heder-i-Futer-Kartice {
+  background-color: rgb(11, 11, 83);
+}
+
+#body-kartice {
+  background-color:  rgb(60, 60, 126);
+}
+
+#about-kartica {
+  justify-self: center;
+}
+
+#donji-deo-futera{
+  background-image: linear-gradient(45deg,red, black, red, black, red, black, red, black, red, black, red, black, red, black);
+  background-repeat: repeat;
+  background-attachment: fixed;
+  border-top: #ffffff;
+  /* background-color:  rgb(0, 0, 0); */
+  height: 75px;
+}
+
+#gornji-deo-futera {
+    background-color:  white;
+    height: 10px;
+    margin-top: 12px;  
+}
+
+#glavni-deo-futera {
+  background-image: linear-gradient(45deg,red, black, red, black, red, black, red, black, red, black, red, black, red, black);
+  background-repeat: repeat;
+  background-attachment: fixed;
+    /* background-color: rgb(0, 0, 0); */
+    
+}
+
+#profil-futer {
+  margin-top: 131px;
+}
+
+#batn{
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+  border-width: 3px;
+}
+
+#batn:hover, #batn:focus #batn.active {
+    border-color: #ffffff;
+    background-color: #ffffff;
+    .slova{
+      color: black;
+    }
+}
+
+#SlikaKonteiner {
+    height: 100px;
+    width: 125px;
+    margin-bottom: 15px;
+    
+}
+
+#SlikaProizvod {
+    height: 100%;
+    width: 100%;
+    
+}
+
+#KarticaParagraf {
+    margin-left: 10px;
+}
+
+
+
+
+

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="sr" style="scroll-snap-type: none;">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="keywords" content="kuglanje, oprema za kuglanje, bowling, kuglane, sport, kuglanje Novi Sad, projektovanje kuglana, staza za kuglanje">
+        <meta name="description" content="Projektovanje i opremanje kuglana i bowling staza, rezervni delovi, odrzavanje.">
+        <link href="style.css" rel="stylesheet">
+        <link href="css\bootstrap.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+        
+
+        <title>AHV Bowling - oprema za kuglane</title>
+</head>
+    <body id="pozadina">
+         
+          
+              
+          
+    
+            <!-- NAVBAR -->
+      
+            <nav class="navbar navbar-expand-lg bg-body-tertiary navbar-dark sticky-top" id="navigacioni">
+              <div class="container-fluid d-flex justify-content-center" id="navigacija">
+                <a class="navbar-brand" href="index.html"><img src="assets\ahv-bowling-logo.jpg" alt="AHV Bowling logo" width="375" height="130"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                  <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    
+                    
+                    
+                    
+                    <li class="nav-item">
+                      <!-- <a href="about.html"  id="link-za-navbar"><button class="btn-primary jusify-center nav-link"><p id="slova">Galerija</p></button></a> -->
+                    </li>
+                    <li class="nav-item">
+                      <!-- <a href="admin.html" id="link-za-navbar"><button class="btn-primary jusify-center nav-link"><p id="slova">Kontakt</p></button></a> -->
+                    </li>
+                  </ul>
+
+                  <ul class="navbar-nav justify-content-center jusify-center  mb-2 mb-lg-0">
+                    <img src="assets\header-kegle.jpg" alt="Kugla koja razbija kegle" class="img-fluid">
+
+                  </ul>
+                  
+
+                  <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                      <a href="proizvodi.html" class="ukloniPlavuLiniju"><button type="button" class="btn-primary jusify-center nav-link" href="#" id="dugmeZaGaleriju"><p class="slova">Proizvodi</p></button></a>
+                    </li>
+                    <li class="nav-item">
+                      <a href="galerija.html" class="ukloniPlavuLiniju"><button type="button" class="btn-primary jusify-center nav-link" href="#" id="dugmeZaGaleriju"><p class="slova">Galerija</p></button></a>
+                    </li>
+                    <li class="nav-item">
+                     <a href="prijatelji.html" class="ukloniPlavuLiniju"><button class="btn-primary jusify-center nav-link" id="dugmeZaPrijatelje"><p class="slova">Prijatelji</p></button></a>
+                    </li>
+                    <li class="nav-item">
+                      <button class="btn-primary jusify-center nav-link sabmit" id="dugmeZaKontakt"><p class="slova">Kontakt</p></button>
+                    </li>
+                    <li class="nav-item" id="Korpa">
+                      <!-- <a href="korpa.html" id="link-za-navbar"><button class="btn-primary jusify-center nav-link" id="Korpa" ><svg id="korpica" xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="#ca6200" class="bi bi-basket" viewBox="0 0 16 16">
+                        <path d="M5.757 1.071a.5.5 0 0 1 .172.686L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1v4.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 1 13.5V9a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h1.217L5.07 1.243a.5.5 0 0 1 .686-.172zM2 9v4.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V9zM1 7v1h14V7zm3 3a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 4 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 6 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 8 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5"/>
+                      </svg></button></a> -->
+                    </li>
+                  </ul>
+                  
+                      
+                    
+                 
+                      
+                </div>
+              </div>
+              
+          </div>
+            </nav>
+
+          <!-- KRAJ NAVBARA -->
+        
+
+          <main role="main">
+          <article itemscope itemtype="https://schema.org/LocalBusiness">
+            <meta name="currenciesAccepted" content="RSD, EUR">
+            <meta name="openingHours" content="24/7">
+            <meta name="paymentAccepted" content="Cash, Credit Card">
+            <meta name="email" content="ahv@beotel.net">
+            <meta name="foundingDate" content="2007">
+            <meta name="location" content="Novi Sad">
+            <meta name="foundingLocation" content="Novi Sad">
+            <meta name="logo" content="assets\ahv-bowling-logo.jpg">
+            <meta name="telephone" content="021 430247">
+          
+
+          <!-- <div class="tagSekcijaKontenjer"> -->
+          <section class="tagSekcija">
+          <div class="kontenjer">
+          <div class="container sekcije">
+          
+          <div class="container">
+          <img src="assets\20 (2).JPG" alt="Kuglana sa 4 staze" class="img-thumbnail">
+          </div>
+          <div class="container">
+          <h1 class="text-center box">Naše usluge</h1>
+          <!-- <p class=""> -->
+            <ul class="box" style="margin-top: 50px;">
+              <li>Uvoz opreme i rezervnih delova za kuglanje i bowling</li>
+              <li>Uvoz sredstava za održavanje opreme</li>
+              <li>Najkvalitetniji proizvodi renomiranih svetskih proizvođača</li>
+              <li>Povoljne cene i rok isporuke od 1 dana naša su najbolja preporuka</li>
+              <li>Projektovanje i izgradnja kuglana i bowling staza</li>
+            </ul>
+          <!-- </p> -->
+          </div>
+          </div>
+
+          <div class="container sekcije">
+          <div class="container">
+          <h1 class=" text-center box">Naši proizvodi</h1>
+          <ul class="mt-5">
+          <li class="box">Čunjevi sa i bez kuglice</li>
+          <li class="box">Usmerivači (umirivači) čunjeva</li>
+          <li class="box">Kugle Aramith 140mm, 150mm, 160mm</li>
+          <li class="box">Plastične pločice za čunjeve se kuglicom</li>
+          <li class="box">Patike za bowling i kuglanje</li>
+          <li class="box">Prekidač 24 V (komplet)</li>
+          <li class="box">Naponski rele LY4</li>
+          <li class="box">Automatski osigurač</li>
+          <li class="box">Mikro prekidači</li>
+          <li class="box">Sijalice</li>
+          <li class="box">Papirne trake za aparate</li>
+          <li class="box">Filcevi za pranje i poliranje staza</li>
+          <li class="box">Vosak za staze</li>
+          <li class="box">Sredstvo za pranje staza</li>
+          <li class="box">Silikon za čunjsko postolje</li>
+          <li class="box">Antiglide</li>
+          <li class="box">Kanap za čunjeve 6 i 5,3mm</li>
+          </ul>
+          </div>
+          <div class="container">
+          <div class="container">
+          <img src="assets\aaa37acb-fd98-418b-b2b1-85d5b1235337.JPG" alt="Naša reklama" class="img-thumbnail">
+          </div></div>
+          </div>
+          </div>
+          </section>
+          </article>
+          </main>
+
+ 
+          
+
+          
+
+          <footer class="text-center text-lg-start bg-body-tertiary  mt-auto skrolaj fuuter">
+  
+            <div id="gornji-deo-futera">
+              <a href="" class="me-4 text-reset">
+              
+              </a>
+            </div>
+            
+          <!-- </section> -->
+          
+        
+          
+          <section class="" id="glavni-deo-futera">
+            <div class="container text-md-start pt-3 " id="glavni-deo-futera">
+              
+              <div class="row">
+                
+                <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                  
+                  <h6 class="text-uppercase fw-bold mb-4">
+                    <i class="fas fa-gem me-3"></i>O NAMA
+                  </h6>
+                  <p id="godinaOtvaranja1"></p>
+                  <!-- <p><strong>AHV d.o.o</strong> <br><br> -->
+                    Firma uspešno posluje od 2007 godine, naš cilj je stvoriti kuglane koje će nadmašiti očekivanja naših klijenata i pružiti im nezaboravno iskustvo koristeći višedecenijsko znanje.
+                  </p>
+                  <strong>AHV d.o.o</strong><br>
+                  Matični broj: 20307439<br>
+                  Pib: 105071901<br>
+                  Tekući račun UniCredit Bank:<br>
+                  170-003000477000177
+                </div>
+                
+        
+                
+                
+              
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                  
+                  <h6 class="text-uppercase fw-bold mb-4">kontakt</h6>
+                  <!-- <p id="adresa1"><i class="fas fa-home me-3"></i></p> -->
+                  <p><i class="me-3">E-mail: <p id="sabmit"> ahv@beotel.net, </p><p id="drugiMejl">ahvbowling@gmail.com</p></p></i>
+                  <p><i class="me-3">Tel/fax: 021 430-247</p></i>
+                  <p><i class="me-3">Mobil.: 063/435-554</p></i>
+                  <strong>AHV d.o.o</strong><br>
+                  Tome Maretića 1<br>
+                  21132 Petrovaradin<br>
+                  Novi Sad<br>
+                  Srbija<br>
+                  </i>
+                  </p>
+                </div>
+                
+              </div>
+              
+            </div>
+          </section>
+          
+          
+          <div class="text-center p-4" id="donji-deo-futera">
+            © 2024 Sva prava zadržana:
+            <a class="text-reset fw-bold" href="index.html">AHV d.o.o.</a>
+          </div>
+          
+        </footer>
+        
+<!-- KRAJ FUTERA -->
+
+  
+
+<script src="js\bootstrap.js"></script>
+<script src="script.js"></script>
+
+         
+
+    </body>
+    
+</html>
